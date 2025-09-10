@@ -5,7 +5,7 @@ const data = [
     company: 'Slickbit Technologies',
     role: 'Senior software engineer',
     period: 'March 2021 - PRESENT',
-    place: 'Full Time',
+    place: 'Hyderabad',
     projects: [
       {
         name: 'Flow.AI (Inventory)',
@@ -21,7 +21,7 @@ const data = [
         responsibilities: [
           'Designed and developed features based on user stories and functional specs',
           'Collaborated with UX team to align business needs',
-          'Fixed production bugs and improved stability',
+          // 'Fixed production bugs and improved stability',
           'Deployed .apk and .ipa builds to stores',
         ],
         tech: ['OpenAI','NodeJS','ExpressJS','MySQL','ReactJS','React Native','Redux','HTML','CSS','Material UI','Git','Jira']
@@ -34,10 +34,10 @@ const data = [
         teamSize: 36,
         responsibilities: [
           'Implemented features from user stories and specifications',
-          'Provided technical guidance to the client',
+          // 'Provided technical guidance to the client',
           'Collaborated across teams to define, design, and ship features',
           'Resolved production issues and optimized performance',
-          'Maintained CI/CD and code versioning in a cloud setup',
+          // 'Maintained CI/CD and code versioning in a cloud setup',
         ],
         tech: ['NodeJS','ExpressJS','MySQL','ReactJS','React Native','Redux','HTML','CSS','Material UI','Git','Jira']
       }
@@ -47,7 +47,7 @@ const data = [
     company: 'Hexaware Technologies',
     role: 'Software engineer',
     period: 'March 2020 - August 2020',
-    place: '—',
+    place: 'Hyderabad',
     projects: [
       {
         name: 'ICICI Bank(iMobile App)',
@@ -65,7 +65,7 @@ const data = [
     company: 'Norm Software',
     role: 'Software engineer',
     period: 'April 2019 - February 2020',
-    place: '—',
+    place: 'Hyderabad',
     projects: [
       {
         name: 'Double Critical BGG',
@@ -76,7 +76,7 @@ const data = [
         responsibilities: [
           'Developed integrations and API fetching; participated in client meetings',
           'Coordinated with UI/UX to enhance user experience',
-          'Delivered iOS (.ipa) and Android (.apk) builds to stores',
+          // 'Delivered iOS (.ipa) and Android (.apk) builds to stores',
         ],
         tech: ['React Native','Python','JavaScript','Redux','HTML','CSS','GitHub']
       }
